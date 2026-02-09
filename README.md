@@ -88,25 +88,3 @@ npm run dev
 
 
 
-
-⚡ Deployment
-
-Deployed on Vercel for instant preview and live testing.
-
-Continuous integration via GitHub ensures that pushes automatically update the live site (if connected).
-
-📝 Challenges & Learnings
-
-Integrating server-side rendering for dynamic SEO pages
-
-Implementing structured data (JSON-LD) for better search engine understanding
-
-Optimizing performance for Lighthouse SEO and performance scores
-
-Designing responsive UI components with reusability
-
-📞 Contact
-
-Developed by: Siva Whankar Vara Prasad
-
-GitHub: https://github.com/Sivawhankarvaraprasad
